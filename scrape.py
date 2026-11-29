@@ -6,7 +6,7 @@ import os
 
 
 url = "https://n-production-serial-code.sekai-en.com/api/serial-code"
-user_id = "165915515984842752"  
+user_id = "164893430936264710"  
 
 headers = {
     "Host": "n-production-serial-code.sekai-en.com",
